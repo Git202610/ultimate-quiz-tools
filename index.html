@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ultimate Quiz Channel Tools</title>
+<style>
+  :root{--ink:#16202e;--muted:#5b6676;--line:#e3e7ee;--accent:#ff0033;--bg:#fbfcfe}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header{background:#fff;border-bottom:1px solid var(--line)}
+  .wrap{max-width:820px;margin:0 auto;padding:0 22px}
+  .top{display:flex;align-items:center;gap:14px;padding:22px 0}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--muted)}
+  .yt{width:30px;height:21px;border-radius:6px;background:var(--accent);position:relative;flex:none}
+  .yt:after{content:"";position:absolute;left:12px;top:5.5px;border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent}
+  h1{font-size:28px;line-height:1.25;margin:0}
+  nav{display:flex;gap:18px;padding:0 0 16px;font-size:15px}
+  nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+  nav a:hover{border-color:var(--accent)}
+  main{padding:10px 0 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px 28px;margin:22px 0}
+  h2{font-size:21px;margin:0 0 6px}
+  h3{font-size:16px;margin:20px 0 4px}
+  p,li{color:#273244}
+  .muted{color:var(--muted);font-size:14px}
+  ul{padding-left:20px}
+  a{color:#0b57d0}
+  footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <span class="yt" aria-hidden="true"></span>
+      <div>
+        <h1>Ultimate Quiz Channel Tools</h1>
+        <span class="badge">Uses YouTube API Services</span>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#privacy">Privacy policy</a>
+      <a href="#terms">Terms of service</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about">
+    <h2>About</h2>
+    <p>Ultimate Quiz Channel Tools is a private, single-user tool that helps the owner of the YouTube channel
+      <a href="https://www.youtube.com/channel/UC81_P-_I98mZHVeD9Sxlbpg">The Ultimate Quiz</a> manage that channel.
+      It is not offered to anyone else, and it only ever acts on this one channel.</p>
+    <h3>What it does</h3>
+    <ul>
+      <li>Uploads the channel owner's own quiz videos. Every upload starts as private.</li>
+      <li>Sets titles, descriptions, tags, translations and a scheduled publish time on private videos, and adds them to the channel's own playlists.</li>
+      <li>Reads comments on the channel's videos and posts replies that the channel owner has approved.</li>
+      <li>Reads the channel's own analytics to plan new videos.</li>
+    </ul>
+    <h3>What it never does</h3>
+    <ul>
+      <li>It never deletes videos or comments.</li>
+      <li>It never makes a video public or unlisted immediately; YouTube publishes a video only at the scheduled time.</li>
+      <li>It never accesses any other channel or any other person's account.</li>
+    </ul>
+    <p class="muted">This tool uses YouTube API Services. By using it you agree to the
+      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy policy</h2>
+    <p class="muted">Last updated: 13 December 2026</p>
+
+    <h3>Who uses this tool</h3>
+    <p>The only user is the owner of The Ultimate Quiz channel. The tool has no sign-up and no accounts for other people.</p>
+
+    <h3>YouTube API Services and Google</h3>
+    <p>This tool uses YouTube API Services. Use of YouTube data is governed by the
+      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h3>What data the tool accesses</h3>
+    <ul>
+      <li>The channel owner's own channel: video details, playlists, scheduled times and channel analytics.</li>
+      <li>Public comments posted on the channel's own videos, including the commenter's display name, so that the owner can read and reply to them.</li>
+    </ul>
+
+    <h3>How the data is used</h3>
+    <p>The data is used only to manage the channel: to publish and schedule videos, to reply to comments, and to decide which videos to make next. It is never sold, shared with third parties, or used for advertising.</p>
+
+    <h3>How the data is stored</h3>
+    <ul>
+      <li>The OAuth access to the channel is stored encrypted in a cloud secrets manager and is never shown to anyone.</li>
+      <li>Comment text and commenter names are read when needed and are not stored by the tool.</li>
+      <li>Channel statistics may be kept as notes for planning; titles and other YouTube data are refreshed or deleted in line with the YouTube API Services Developer Policies (within 30 days, or up to 36 months for public statistics and derived metrics).</li>
+    </ul>
+
+    <h3>Cookies</h3>
+    <p>This website and the tool do not use cookies and do not track visitors.</p>
+
+    <h3>Revoking access and deleting data</h3>
+    <p>Access to the channel can be revoked at any time on the
+      <a href="https://myaccount.google.com/permissions">Google security settings page</a>.
+      When access is revoked, the stored token stops working at once, and the owner then deletes it from the secrets manager. Anyone whose public comment was read can ask for any related note to be deleted by contacting the address below; it will be deleted within 7 days.</p>
+  </section>
+
+  <section id="terms">
+    <h2>Terms of service</h2>
+    <p class="muted">Last updated: 13 December 2026</p>
+    <ul>
+      <li>This tool is a private tool for managing one YouTube channel and is not offered to the public.</li>
+      <li>It uses YouTube API Services. By using it, the user agrees to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+      <li>The tool is provided as is, without warranties.</li>
+      <li>These terms may be updated; the date above shows the latest version.</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this tool or about data deletion: <a id="mail" href="mailto:the.ultimate.quiz.hq@gmail.com">the.ultimate.quiz.hq@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Ultimate Quiz Channel Tools · Uses YouTube API Services · <a href="#privacy">Privacy policy</a> · <a href="#terms">Terms of service</a></div>
+</footer>
+</body>
+</html>
